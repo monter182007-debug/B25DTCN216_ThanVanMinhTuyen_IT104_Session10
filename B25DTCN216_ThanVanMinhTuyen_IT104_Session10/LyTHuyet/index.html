@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .content {
+            border: 2px solid;
+            display: flex;
+            /* flex-direction: column; */
+            justify-content: space-evenly;
+            align-items: center;
+            /* flex-wrap: wrap; */
+            height: 100vh;
+            /* align-content:center; */
+            gap: 20px;
+        }
+        .item3 {
+            order: -1;
+        }
+    </style>
+</head>
+<body>
+    <main class="content">
+        <div style="background-color: red; " class="item1">
+            con1
+        </div>
+
+        <div style="background-color: aquamarine; " class="item2">
+            con2
+        </div>
+
+        <div style="background-color: chartreuse;" class="item2">
+            con3
+        </div>
+    </main>
+</body>
+</html>

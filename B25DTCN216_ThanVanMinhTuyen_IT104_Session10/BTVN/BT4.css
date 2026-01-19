@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.content {
+    display: flex;
+    background-color: #F4F4F4;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 50px;
+}
+img {
+    width: 150px;
+    height: 100px;
+    border-radius: 10px;
+}
+.item {
+    justify-items: center;
+    font-weight: bold;
+}

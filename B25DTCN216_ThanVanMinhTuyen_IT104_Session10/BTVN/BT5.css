@@ -1,0 +1,163 @@
+/* 1. Thiết lập cơ bản & Nền */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; /* Thêm font chữ cho giống mẫu */
+}
+
+body {
+    background-color: #fcfcfc; /* Màu nền xám trắng nhẹ cho sạch */
+    padding-top: 40px;
+}
+
+/* 2. KHUNG BAO NGOÀI *//* RESET & FONT CHỮ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Sửa font chữ sang Arial cho hiện đại giống mẫu */
+    font-family: Arial, Helvetica, sans-serif; 
+}
+
+body {
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+}
+
+/* KHUNG CONTAINER (Giới hạn chiều rộng để web không bị bè ra) */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.main-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* CẤU HÌNH HÀNG (ROW) */
+.row {
+    display: flex;
+    gap: 20px; /* Khoảng cách giữa các thẻ */
+    margin-bottom: 30px;
+}
+
+/* CHIA TỈ LỆ CỘT */
+.big { flex: 6; }   /* 60% */
+.small { flex: 2; } /* 20% */
+.card { flex: 1; }  /* Hàng dưới tự chia đều */
+
+/* STYLE CHO THẺ CARD */
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Đổ bóng nhẹ */
+    overflow: hidden; /* Bo góc cả ảnh */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+/* Hiệu ứng khi di chuột vào thẻ */
+.card:hover {
+    transform: translateY(-5px);
+}
+.card img {
+    width: 100%;
+    height: 250px; /* Chiều cao cố định */
+    
+    object-fit: cover; 
+}
+
+/* PHẦN CHỮ */
+.info {
+    padding: 20px;
+    text-align: center;
+}
+
+.info h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.info .price {
+    color: #d4a017; /* Màu vàng */
+    font-weight: bold;
+}
+.container {
+    max-width: 1100px; /* Giới hạn chiều rộng web */
+    margin: 0 auto;    /* Căn giữa khung container */
+    padding: 0 20px;   /* Khoảng đệm 2 bên lề */
+}
+
+/* 3. Tiêu đề chính */
+.main-title {
+    text-align: center; /* Căn giữa chữ */
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: #333;
+    text-transform: capitalize; 
+}
+
+/* --- CẤU HÌNH DÒNG (ROW) --- */
+.row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px; 
+    align-items: stretch; 
+}
+
+/* --- CHIA TỈ LỆ --- */
+.big {
+    flex: 6; /* 60% */
+}
+
+.small {
+    flex: 2; /* 20% */
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden; 
+    transition: transform 0.3s ease; /* Hiệu ứng mượt khi di chuột */
+    
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hiệu ứng nhấc lên khi hover (Optional - cho xịn hơn) */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- XỬ LÝ ẢNH --- */
+.card img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover; /* Cắt ảnh vừa khung, không méo */
+
+/* --- PHẦN CHỮ --- */
+.info {
+    padding: 20px 15px; /* Tăng padding chút cho thoáng */
+    text-align: center;
+    margin-top: auto; 
+}
+
+.info h3 {
+    font-size: 16px; /* Chỉnh size chữ vừa phải */
+    margin-bottom: 10px;
+    color: #000;
+    font-weight: bold;
+}
+
+.info .price {
+    color: #d4a017;
+    font-weight: bold;
+    font-size: 14px;
+}

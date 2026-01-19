@@ -1,0 +1,189 @@
+/* --- RESET CSS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif; /* Font chữ thường */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Biến màu sắc */
+:root {
+    --gold-color: #D4AF37; /* Màu vàng kim sang trọng */
+    --dark-bg: #1a1a1a;    /* Màu nền đen xám */
+    --text-light: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- 1. HEADER --- */
+.header {
+    background-color: #111;
+    padding: 15px 0;
+    border-bottom: 1px solid #333;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between; /* Đẩy Logo và Menu ra 2 bên */
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold-color);
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar a {
+    color: #bbb;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--gold-color);
+}
+
+/* --- 2. HERO SECTION --- */
+.hero-section {
+    /* Ảnh nền nhà hàng tối màu */
+    background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 60vh; /* Chiều cao khoảng 60% màn hình */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #ddd;
+    font-weight: 300;
+}
+
+/* Nút bấm vàng */
+.btn-gold {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: var(--gold-color);
+    color: #1a1a1a;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px; /* Bo tròn nút */
+    transition: background 0.3s;
+}
+
+.btn-gold:hover {
+    background-color: #b89628;
+    color: white;
+}
+
+/* --- 3. FEATURED DISHES --- */
+.featured-section {
+    padding: 60px 0;
+    background-color: white;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #222;
+    position: relative;
+    display: inline-block;
+}
+
+/* Tạo gạch chân màu vàng dưới tiêu đề */
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--gold-color);
+    margin: 10px auto 0; /* Căn giữa gạch chân */
+}
+
+/* Lưới ảnh 4 cột */
+.image-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.img-card {
+    flex: 1; /* Chia đều 4 phần */
+    border-radius: 15px; /* Bo góc ảnh */
+    overflow: hidden; /* Cắt phần ảnh thừa */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Đổ bóng nhẹ */
+    height: 250px; /* Chiều cao cố định */
+}
+
+.img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Giữ ảnh không bị méo */
+    transition: transform 0.4s;
+}
+
+.img-card:hover img {
+    transform: scale(1.1); /* Phóng to nhẹ khi di chuột */
+}
+
+/* --- 4. ABOUT SECTION --- */
+.about-section {
+    background-color: #222; /* Nền xám đen */
+    padding: 60px 0;
+    text-align: center;
+    color: #ccc;
+}
+
+.about-title {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold-color);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    max-width: 800px;
+    margin: 0 auto; /* Căn giữa đoạn văn */
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #111;
+    color: #666;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    border-top: 1px solid #333;
+}

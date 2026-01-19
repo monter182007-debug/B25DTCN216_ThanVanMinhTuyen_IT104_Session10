@@ -1,0 +1,97 @@
+/* Reset CSS để xóa khoảng trắng mặc định */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* --- HEADER --- */
+.head {
+    background-color: #1a1a1a; /* Màu đen như mẫu */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px; /* Thụt vào 2 bên chút cho đẹp */
+    height: 70px;
+    color: #D4AF37;
+}
+
+.head .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: #DDDDDD;
+    text-decoration: none;
+    margin-left: 30px; /* Cách nhau ra */
+    font-size: 14px;
+    text-transform: uppercase; /* Chữ in hoa */
+}
+
+/* --- MAIN SECTION (Phần nền màu be) --- */
+.menu-section {
+    background-color: #FEF6ED; /* Màu nền vàng nhạt giống ảnh mẫu */
+    padding: 60px 0; /* Khoảng cách trên dưới của cả khối */
+    min-height: 100vh; /* Đảm bảo nó cao ít nhất bằng màn hình */
+}
+
+/* --- CONTAINER (Cái khung vô hình để căn giữa) --- */
+.container {
+    max-width: 1200px; /* Chỉ rộng tối đa 1200px thôi */
+    margin: 0 auto; /* Căn giữa container */
+    padding: 0 20px; /* Để khi thu nhỏ màn hình không bị dính sát lề */
+}
+
+/* --- CARD LIST (Flexbox cha) --- */
+.card-list {
+    display: flex;
+    justify-content: space-between; /* Chia đều khoảng cách */
+    gap: 30px; /* Khoảng cách giữa các thẻ (Thay thế margin thủ công) */
+}
+
+/* --- CARD (Từng thẻ trắng) --- */
+.card {
+    background-color: #FFFFFF;
+    border-radius: 15px; /* Bo tròn góc */
+    padding: 30px; /* Khoảng cách từ viền vào chữ */
+    /* Layout bên trong thẻ: Đẩy ảnh xuống đáy nếu muốn (tuỳ chọn) */
+    display: flex;
+    flex-direction: column;
+}
+
+.card h3 {
+    color: #D4AF37; /* Màu vàng đồng */
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.card .desc {
+    color: #555;
+    line-height: 1.6; /* Giãn dòng cho dễ đọc */
+    margin-bottom: 30px; /* Đẩy ảnh ra xa chữ một chút */
+    text-align: justify; /* Căn đều 2 bên văn bản */
+    font-size: 14px;
+}
+
+/* --- XỬ LÝ ẢNH (Quan trọng nhất) --- */
+.card-img {
+    margin-top: auto; /* Đẩy ảnh xuống dưới cùng nếu chữ ngắn dài khác nhau */
+}
+
+.card-img img {
+    width: 100%; /* Ảnh luôn rộng bằng 100% cái thẻ chứa nó */
+    height: 200px; /* Chiều cao cố định cho ảnh đẹp đều nhau */
+    border-radius: 10px;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #1a1a1a;
+    color: #666;
+    padding: 20px 40px;
+    text-align: left;
+    font-size: 12px;
+}
+
